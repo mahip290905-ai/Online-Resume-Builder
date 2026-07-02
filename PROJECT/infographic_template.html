@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Infographic Resume Template</title>
+    <style>
+        body {
+            font-family: 'Georgia', serif;
+            background-color: #f9f9f9;
+        }
+        .container {
+            width: 80%;
+            margin: 0 auto;
+            padding: 20px;
+            background: white;
+            border-radius: 8px;
+            box-shadow: 0 0 10px #ddd;
+        }
+        .skill-bar {
+            background: #ddd;
+            width: 100%;
+            height: 20px;
+            margin-bottom: 10px;
+            border-radius: 5px;
+        }
+        .skill-fill {
+            background: blue;
+            height: 100%;
+            text-align: right;
+            color: white;
+            padding-right: 5px;
+            border-radius: 5px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>{{name}}</h1>
+        <h3>{{job_title}}</h3>
+
+        <h2>Skills</h2>
+        <div class="skill-bar">
+            <div class="skill-fill" style="width: {{skill_1_level}}%">{{skill_1}}</div>
+        </div>
+        <div class="skill-bar">
+            <div class="skill-fill" style="width: {{skill_2_level}}%">{{skill_2}}</div>
+        </div>
+
+        <h2>Experience Timeline</h2>
+        <p>{{year_1}}: {{position_1}}</p>
+    </div>
+</body>
+</html>

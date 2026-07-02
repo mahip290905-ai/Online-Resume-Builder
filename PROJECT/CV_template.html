@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Functional Resume Template</title>
+    <style>
+        body {
+            font-family: 'Verdana', sans-serif;
+        }
+        .header {
+            background-color: lightgray;
+            padding: 10px;
+        }
+        .section {
+            margin-top: 20px;
+        }
+        h2 {
+            color: green;
+        }
+    </style>
+</head>
+<body>
+    <div class="header">
+        <h1>{{name}}</h1>
+        <p><strong>Email:</strong> {{email}} | <strong>Phone:</strong> {{phone}}</p>
+    </div>
+
+    <div class="section">
+        <h2>Skills</h2>
+        <ul>
+            {{skills_list}}
+        </ul>
+    </div>
+
+    <div class="section">
+        <h2>Professional Summary</h2>
+        <p>{{summary}}</p>
+    </div>
+</body>
+</html>

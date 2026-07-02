@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Chronological Resume Template</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+        }
+        .section {
+            margin-bottom: 20px;
+        }
+        h2 {
+            color: darkblue;
+        }
+    </style>
+</head>
+<body>
+    <h1>{{name}}</h1>
+    <p><strong>Email:</strong> {{email}} | <strong>Phone:</strong> {{phone}}</p>
+
+    <div class="section">
+        <h2>Work Experience</h2>
+        <p><strong>Company:</strong> {{company}}</p>
+        <p><strong>Job Title:</strong> {{job_title}}</p>
+        <p><strong>Start Date:</strong> {{start_date}} | <strong>End Date:</strong> {{end_date}}</p>
+        <p>{{responsibilities}}</p>
+    </div>
+
+    <div class="section">
+        <h2>Education</h2>
+        <p><strong>Institution:</strong> {{institution}}</p>
+        <p><strong>Degree:</strong> {{degree}}</p>
+        <p><strong>Field of Study:</strong> {{field_of_study}}</p>
+        <p><strong>Start Date:</strong> {{edu_start_date}} | <strong>End Date:</strong> {{edu_end_date}}</p>
+    </div>
+</body>
+</html>
